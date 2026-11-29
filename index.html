@@ -228,7 +228,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-t
     <div class="why">
       <div class="why-tx"><small>ليه عاملين كتالوج التوريد؟</small><h3>عشان تلاقي منتجك من غير لف</h3>
       <p>بنجمّع في الكتالوج منتجات مطلوبة من موردين موثوقين، عشان أي تاجر أو مسوّق يدخل يشوف ويختار. لو المنتج اللي عايزه مش موجود، ابعتلنا صورته — ولو قدرنا نوفّره هنوفّره ونخزّنه ونشحنه لعملائك.</p></div>
-      <div class="why-act"><a class="btn btn-o" href="#catalog">تصفّح كتالوج التوريد</a><a class="btn btn-line" href="#partners">منتجات تجارنا للمسوقين</a></div>
+      <div class="why-act"><a class="btn btn-o" href="#catalog">تصفّح كتالوج التوريد</a><a class="btn btn-line" href="#partners">منتجات تجارنا — من غير مخزون</a></div>
     </div>
     <p class="note">الصور توضيحية مولّدة بالذكاء الاصطناعي، مش صور من مخزننا. الأسعار بتتحدد لكل تاجر حسب حجم الشحنات — كلّمنا ونبعتلك العرض.</p>
   </div>
@@ -261,11 +261,11 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-t
 
 <section id="partners" class="partners-sec" aria-labelledby="p-h">
   <div class="wrap">
-    <div class="sh"><small>للمسوّقين</small><h2 id="p-h">منتجات تجار Fulfill Pro</h2><p>منتجات موجودة فعلًا في مخزننا وبتاعة تجار شغالين معانا. تقدر تشتغل عليها وتسوّقها من غير ما تدفع تمن البضاعة — إحنا بنأكد ونشحن ونحصّل.</p></div>
+    <div class="sh"><small>اشتغل من غير مخزون</small><h2 id="p-h">منتجات تجار Fulfill Pro</h2><p>منتجات موجودة فعلًا في مخزننا وبتاعة تجار شغالين معانا. ده مش نظام أفلييت: إنت بتشتغل معانا كتاجر، بس من غير ما تشتري بضاعة ولا تشيل مخزون.</p></div>
     <div class="p-hero"><figure><img src="https://lh3.googleusercontent.com/d/19DtsXZfsKZgT6mqubyi85xxANcAGoJw_=w1000" alt="صورة توضيحية لمسوّقة بتصوّر منتج" loading="lazy" referrerpolicy="no-referrer"><figcaption class="aicap">صورة توضيحية مولّدة بالذكاء الاصطناعي</figcaption></figure><div class="perks">
-      <div class="perk"><b>1</b><h3>مش هتشتري بضاعة</h3><p>البضاعة موجودة عندنا في المخزن، إنت بتسوّق بس.</p></div>
-      <div class="perk"><b>2</b><h3>إحنا بنكمّل الأوردر</h3><p>تأكيد وتغليف وشحن وتحصيل علينا.</p></div>
-      <div class="perk"><b>3</b><h3>اختار واتكلم معانا</h3><p>اضغط على المنتج ونبعتلك التفاصيل وطريقة الشغل.</p></div>
+      <div class="perk"><b>1</b><h3>مش هتدفع تمن بضاعة</h3><p>البضاعة موجودة في مخزننا، ومش محتاج تشتري أو تخزّن حاجة.</p></div>
+      <div class="perk"><b>2</b><h3>ولا هتشيل مرتجعات</h3><p>المرتجع بيرجع مخزننا، فمش هيتبقى عندك بضاعة تلبس فيها.</p></div>
+      <div class="perk"><b>3</b><h3>بتتحاسب زي أي تاجر</h3><p>بتدفع مصاريف الفولفيلمنت والمرتجع بس. اختار المنتج وكلّمنا، والفريق يشرحلك التفاصيل.</p></div>
     </div></div>
     <div class="bar" style="top:64px"><div class="search"><input id="q2" type="search" placeholder="دوّر في منتجات التجار…" aria-label="بحث في منتجات التجار"></div><div class="cats" id="cats2" role="toolbar" aria-label="أقسام منتجات التجار"></div></div>
     <p class="count" id="count2"></p>
@@ -335,7 +335,7 @@ function setup(o){
   }).catch(()=>{if(o.soon){document.getElementById(o.soon).style.display="block";q.closest(".bar").style.display="none";}else{cnt.textContent="";emp.style.display="block";}});
 }
 setup({sheet:"catalog",grid:"grid",q:"q",cats:"cats",count:"count",empty:"empty",upd:"updated",btn:"تواصل واتساب",msg:p=>`السلام عليكم، محتاج أعرف تفاصيل عن المنتج ده من كتالوج Fulfill Pro:\n${p.name}\nكود: ${p.code}`});
-setup({sheet:"partners",grid:"grid2",q:"q2",cats:"cats2",count:"count2",empty:"empty2",soon:"soon2",badge:"متاح للمسوقين",alt:true,btn:"اشتغل عليه كمسوّق",msg:p=>`السلام عليكم، أنا مسوّق وعايز أشتغل على المنتج ده من منتجات تجار Fulfill Pro:\n${p.name}\nكود: ${p.code}`});
+setup({sheet:"partners",grid:"grid2",q:"q2",cats:"cats2",count:"count2",empty:"empty2",soon:"soon2",badge:"من غير مخزون",alt:true,btn:"اشتغل على المنتج ده",msg:p=>`السلام عليكم، عايز أشتغل على المنتج ده من منتجات تجار Fulfill Pro:\n${p.name}\nكود: ${p.code}`});
 }
 </script>
 </body>
