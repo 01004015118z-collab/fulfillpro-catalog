@@ -3,121 +3,339 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كتالوج Fulfill Pro</title>
-<meta name="description" content="كتالوج منتجات التوريد من Fulfill Pro — اختار المنتج وكلّمنا واتساب.">
-<meta property="og:title" content="كتالوج منتجات Fulfill Pro">
-<meta property="og:description" content="اختار المنتج اللي يناسب متجرك وكلّمنا واتساب.">
+<title>Fulfill Pro | فولفيلمنت متكامل وكتالوج منتجات للتجار</title>
+<meta name="description" content="Fulfill Pro — توريد، تخزين، تجهيز وتغليف، شحن وتحصيل لكل محافظات مصر. وكتالوج منتجات للتجار.">
+<meta property="og:title" content="Fulfill Pro — سيبها علينا">
+<meta property="og:description" content="توريد • تخزين • تجهيز وتغليف • شحن وتحصيل • مرتجعات — لكل محافظات مصر.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a confident wholesale catalogue for Egyptian online merchants — quick to scan on a phone.
-   IDEA: a warehouse shelf — products sit in bins with a barcode-style code label.
-   PICTURE: the product grid itself, under a navy band with the logo and search.
-   COLOUR and TYPE: navy #07152F ground, electric blue #168BFF, cyan #19C8E8, orange #FF8A24 accent; Cairo.
-   LAYOUT: sticky search + category chips, responsive card grid, WhatsApp on every card. */
-:root{color-scheme:light dark;--navy:#07152F;--blue:#168BFF;--cyan:#19C8E8;--orange:#FF8A24;
---bg:light-dark(#f4f7fb,#060f22);--card:light-dark(#ffffff,#0d1d3d);--ink:light-dark(#0b1630,#eaf2ff);--mut:light-dark(#5b6b86,#9fb2d4);--line:light-dark(#dfe6f1,#1c3260)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: confident Egyptian logistics partner talking to small online sellers — plain, warm, direct.
+   IDEA: the order's journey — from supplier shelf to customer door — drawn as one continuous line.
+   PICTURE: hand-built flat illustrations per service in brand colours, a route line threading through the page.
+   COLOUR/TYPE: navy #07152F, blue #168BFF, cyan #19C8E8, orange #FF8A24 accent; Cairo 400–900.
+   LAYOUT: hero → services grid → 4-step journey → product catalogue → contact band. Mobile first. */
+:root{--navy:#07152F;--navy2:#0d2148;--blue:#168BFF;--cyan:#19C8E8;--orange:#FF8A24;--bg:#f5f8fc;--card:#fff;--ink:#0b1630;--mut:#5a6a85;--line:#e1e8f2;--r:20px}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Cairo,Tahoma,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Cairo,Tahoma,sans-serif;overflow-x:clip}
 a{color:inherit}
-.top{background:var(--navy);color:#fff;padding:22px max(5vw,16px) 26px;position:relative;overflow:hidden}
-.top::after{content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(25,200,232,.28),transparent 65%);pointer-events:none}
-.brand{display:flex;align-items:center;gap:14px}
-.brand img{width:58px;height:58px}
-.brand b{font-size:24px;font-weight:900;direction:ltr}
-.brand span{display:block;font-size:14px;color:#a9c7f5}
-h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:18px 0 6px;font-weight:900;text-wrap:balance}
-.lead{margin:0;color:#cfe0ff;max-width:640px}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;font-size:14px}
-.stats span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 12px;border-radius:999px}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
-.search{display:flex;gap:10px}
-.search input{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px Cairo,sans-serif;padding:0 14px}
+img,svg{display:block}
+.wrap{max-width:1200px;margin:auto;padding:0 max(4vw,16px)}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(7,21,47,.92);backdrop-filter:blur(10px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:40px;height:40px}
+.logo b{font-weight:900;font-size:19px;direction:ltr}
+.nav nav{display:flex;gap:4px;margin-inline-start:auto}
+.nav nav a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:10px;color:#cfe0ff}
+.nav nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 22px;border-radius:14px;font:700 16px Cairo,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn-wa{background:#1fa855;color:#fff}
+.btn-o{background:var(--orange);color:var(--navy)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.25)}
+.nav .btn{height:40px;padding:0 16px;font-size:14px}
+@media(max-width:760px){.nav nav{display:none}.nav .btn{margin-inline-start:auto}}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:56px 0 72px}
+.hero::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(22,139,255,.35),transparent 62%);top:-260px;left:-220px}
+.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(25,200,232,.22),transparent 62%);bottom:-260px;right:-120px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.kicker{display:inline-flex;gap:8px;align-items:center;background:rgba(255,138,36,.14);color:var(--orange);border:1px solid rgba(255,138,36,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.hero h1{font-size:clamp(38px,6.4vw,72px);line-height:1.08;font-weight:900;margin:16px 0 14px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:#cfe0ff;margin:0 0 26px;max-width:560px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips span{font-size:14px;font-weight:600;color:#cfe0ff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:5px 12px;border-radius:999px}
+.hero-art{width:100%;max-width:560px;margin-inline:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art{max-width:400px;order:-1}.hero{padding:32px 0 56px}}
+/* sections */
+section{padding:72px 0}
+.sh{text-align:center;max-width:680px;margin:0 auto 40px}
+.sh small{color:var(--blue);font-weight:800;font-size:15px;letter-spacing:.3px}
+.sh h2{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:6px 0 10px;font-weight:900;text-wrap:balance}
+.sh p{color:var(--mut);margin:0;font-size:17px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+.s{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.s:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(7,21,47,.35)}
+.s .art{background:linear-gradient(160deg,#0d2148,#07152F);aspect-ratio:16/10;display:grid;place-items:center;position:relative}
+.s .art svg{width:78%;height:auto}
+.s .num{position:absolute;top:12px;inset-inline-start:12px;font:800 12px/1 Cairo;color:var(--cyan);background:rgba(25,200,232,.12);padding:6px 9px;border-radius:8px;direction:ltr}
+.s .tx{padding:16px 18px 20px}
+.s h3{margin:0 0 4px;font-size:20px;font-weight:800}
+.s p{margin:0;color:var(--mut);font-size:15px}
+.s.feat{grid-column:span 2;flex-direction:row}
+.s.feat .art{aspect-ratio:auto;flex:1.1}
+.s.feat .tx{flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px}
+.s.feat h3{font-size:24px}
+.s.wide{grid-column:1/-1}.s.wide .art{flex:1.1;min-height:240px}
+.s.feat .tag{align-self:flex-start;background:var(--orange);color:var(--navy);font-weight:800;font-size:13px;padding:4px 10px;border-radius:8px;margin-bottom:10px}
+@media(max-width:640px){.s.feat{grid-column:auto;flex-direction:column}.s.feat .art{aspect-ratio:16/10}}
+.note{font-size:13px;color:var(--mut);text-align:center;margin-top:18px}
+/* steps */
+.steps-sec{background:var(--navy);color:#fff}
+.steps-sec .sh p{color:#a9c1e8}
+.steps-sec .sh small{color:var(--cyan)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:st;position:relative}
+.step{background:var(--navy2);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:22px;position:relative}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--orange);color:var(--navy);font-size:20px;font-weight:900;margin-bottom:12px}
+.step h3{margin:0 0 4px;font-size:19px}
+.step p{margin:0;color:#a9c1e8;font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+/* catalog */
+.bar{position:sticky;top:64px;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:18px}
+.search input{width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:16px Cairo,sans-serif;padding:0 16px}
 .search input:focus{outline:2px solid var(--blue);border-color:transparent}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
-.chips button{flex:none;height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Cairo,sans-serif;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.chips button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
-main{padding:20px max(5vw,16px) 40px;max-width:1240px;margin:auto}
-.count{color:var(--mut);font-size:14px;margin:0 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.ph{aspect-ratio:1/1;background:light-dark(#eef3fa,#0a1832);display:grid;place-items:center;position:relative}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+.cats button{flex:none;height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:700 15px Cairo,sans-serif;cursor:pointer}
+.cats button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.cats button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.count{color:var(--mut);font-size:14px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(7,21,47,.35)}
+.ph{aspect-ratio:1/1;background:#eef3fa;display:grid;place-items:center;position:relative}
 .ph img{width:100%;height:100%;object-fit:cover}
-.ph svg{width:44%;opacity:.55}
-.code{position:absolute;top:10px;inset-inline-start:10px;background:var(--navy);color:#fff;font:700 12px/1 Cairo,sans-serif;padding:6px 9px;border-radius:8px;direction:ltr;letter-spacing:.5px}
-.tag{position:absolute;top:10px;inset-inline-end:10px;background:var(--orange);color:var(--navy);font:700 12px/1 Cairo;padding:6px 9px;border-radius:8px}
-.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.body h3{margin:0;font-size:17px;line-height:1.35}
-.body p{margin:0;color:var(--mut);font-size:14px;flex:1}
+.ph svg{width:40%;color:#9fb2d4}
+.code{position:absolute;top:10px;inset-inline-start:10px;background:var(--navy);color:#fff;font:700 12px/1 Cairo;padding:6px 9px;border-radius:8px;direction:ltr}
+.tag2{position:absolute;top:10px;inset-inline-end:10px;background:var(--orange);color:var(--navy);font:700 12px/1 Cairo;padding:6px 9px;border-radius:8px}
+.cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.cb h3{margin:0;font-size:16px;line-height:1.4}
+.cb p{margin:0;color:var(--mut);font-size:14px;flex:1}
 .wa{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;height:44px;border-radius:12px;background:#1fa855;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
 .wa:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
-.empty{text-align:center;color:var(--mut);padding:50px 0;display:none}
-footer{background:var(--navy);color:#cfe0ff;padding:28px max(5vw,16px);text-align:center;font-size:15px}
-footer b{color:#fff}
-footer .num{direction:ltr;display:inline-block;color:var(--cyan);font-weight:700}
-@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.body h3{font-size:15px}.body{padding:10px}.wa{font-size:14px}}
-@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translateY(-3px)}}
+.empty{text-align:center;color:var(--mut);padding:40px 0;display:none}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cb h3{font-size:14px}.cb{padding:10px}.wa{font-size:13px;height:40px}}
+.why{margin-top:22px;background:var(--navy);color:#fff;border-radius:var(--r);padding:28px;display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:center;position:relative;overflow:hidden}
+.why::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(25,200,232,.25),transparent 65%);left:-100px;bottom:-160px}
+.why small{color:var(--cyan);font-weight:800}
+.why h3{margin:4px 0 8px;font-size:clamp(22px,3vw,30px);font-weight:900}
+.why p{margin:0;color:#cfe0ff}
+.why-act{display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}
+.btn-line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+@media(max-width:760px){.why{grid-template-columns:1fr}}
+.partners-sec{background:linear-gradient(180deg,#eaf4ff,var(--bg))}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.perk{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.perk b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--blue);color:#fff;font-weight:900;margin-bottom:8px}
+.perk h3{margin:0 0 2px;font-size:17px}.perk p{margin:0;color:var(--mut);font-size:14px}
+@media(max-width:760px){.perks{grid-template-columns:1fr}}
+.soon{background:#fff;border:2px dashed var(--line);border-radius:var(--r);padding:36px;text-align:center;display:none}
+.soon h3{margin:0 0 6px;font-size:22px}.soon p{margin:0 0 16px;color:var(--mut)}
+.wa.alt{background:var(--blue)}
+.badge{position:absolute;bottom:10px;inset-inline-start:10px;background:#1fa855;color:#fff;font:700 12px/1 Cairo;padding:6px 9px;border-radius:8px}
+.hero-art{margin:0;position:relative}
+.hero-art img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.12)}
+.hero-art figcaption,.aicap{position:absolute;bottom:10px;inset-inline-start:10px;background:rgba(7,21,47,.72);color:#cfe0ff;font-size:11px;padding:3px 8px;border-radius:6px}
+.s .art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.s .art .num{z-index:1}
+.s .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,21,47,.35))}
+.p-hero{display:grid;grid-template-columns:1fr 1.2fr;gap:20px;align-items:stretch;margin-bottom:22px}
+.p-hero figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;min-height:240px}
+.p-hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.p-hero .perks{grid-template-columns:1fr;margin:0}
+@media(max-width:760px){.p-hero{grid-template-columns:1fr}}
+/* contact */
+.cta{background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}
+.cta h2{margin:0 0 6px;font-size:clamp(26px,3.6vw,38px);font-weight:900;line-height:1.2}
+.cta p{margin:0;font-size:17px;color:#eaf6ff}
+.cta .act{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.cta .act .btn{height:54px;font-size:17px}
+.cta .btn-n{background:var(--navy);color:#fff}
+@media(max-width:760px){.cta{grid-template-columns:1fr;padding:28px}}
+footer{background:var(--navy);color:#a9c1e8;padding:44px 0 28px;margin-top:72px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h4{color:#fff;margin:0 0 8px;font-size:16px}
+footer p{margin:0 0 6px}
+footer .ltr{direction:ltr;display:inline-block}
+footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-top:16px;font-size:13px;text-align:center}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+.fab{position:fixed;bottom:18px;inset-inline-start:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
+.fab svg{width:30px;height:30px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="brand"><img src="data:image/webp;base64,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" alt="Fulfill Pro"><div><b>Fulfill Pro</b><span>توريد · تخزين · تجهيز · شحن</span></div></div>
-  <h1>كتالوج منتجات التوريد</h1>
-  <p class="lead">اختار المنتج اللي يناسب متجرك، وابعتلنا كوده على واتساب، وإحنا نرجعلك بالسعر حسب الكمية ونوصّله لمخزنك أو نشحنه لعملائك.</p>
-  <div class="stats"><span id="nTotal">—</span><span id="updated">—</span><span>الأسعار حسب الكمية عند الطلب</span></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="data:image/webp;base64,UklGRoISAABXRUJQVlA4WAoAAAAQAAAAcwAAcwAAQUxQSGgEAAABkEVt/9lI/7RjT3eWY6xt27Zt2zYG693h2rzy9sxiPHNs215vkTb/i7Zpmvz+5+xlREwA+p9JmVhJWrZxcnJsKbE2FRHAwrHnpFWHLt158Vb6+bP07cu7lw+vmdLb2ZICy8Jz3PaATxnVv2nMmv5TkxkavGtiW0uArLotux5eLsOcyyujAlb3tAHFyGO+f8J3bPCfKSFL2hpDYd7nQGg95mlj2LGBlhBYDPFOlmEeKzIuj7QWmkk/7wwa81yde2WImaDa7k9UYgGq0o53ogRjO+/9HyxQ2edlEoF09ivDAq6+0YsSgNl0qQILmg5bYMm7FnvysOBLjjryrN31Rgzgz1tdedX3hRyDqHwzlOINNUKqxkAy4RNFPKHGRWBA46eLeUGNi8KgJk0X82FEBAY2fhJluL5SDG7EMIO1e6GGh3nbzUAtrssxwPQdJ4OY7WnCIP86YWWI6XkY6LLFIu46SzHYkX04s/FTwEUHOnBEzSvHgNetEnHj9QGDHt6VE5P9f2CTn7Hgol8iBj57JAcW3kro1P62+g3JxOAXjtfL3JuGT+1vo0+fZEzA3OF6GB2QkYA+Z8rOPRQTMaYzu/n1ZPi5hmJj5c+QAT+SsOmagAmZPYDNsh+k+LuF0mVxnSEFvm+ryzMcEzOxi65x5eSon62D2i4jB31UrM0iABP0sZ02x08kifLS1jODJEVDtU2qJknTfG2rf5NEvkMLdYgmCXPBWMPkEibqLUsNqztkeSXRkLwky8fWGi3fkuWbq0YbKVmiPTWcPpMlri25HKVkifbUaPmWLGGuGpJXZPnYRsP6LlleN9MwvUyW21YaosM0SRgfYw205g9JFLsoLVNqSPJ9IdLaO4skxcO1OYeSJKadNstgkjy110btkpNDdUKsDU2sJEfjPKSzbRQ5Urrrsgwgx2N7XWjVL1LIdlAseqaQIm8IYmkTQornDmzQkiYy/N5EsWobRoaE7oi18TEFCVS+5uzQwAwSFI5BelpeVsHH3LLTB43Mha9sKtLb6ooKOuaWRD80JB26gvGIQ7PjMtiUflZcoE6fYYvtjTgVLauGrHGTETdIcoOGS32vFeK6Zxhc8YMR59T8EqiqV4u5Q5ZHf8H0z9sOGdLxlhIi9VMPZNiubxiAPvdFhh4aDk/8eGRwamI8NOmzxYZDoulJsGQtNEZ8FE+PhyR9oQnip3hiBBzxs40RX6lhb2kY1J/HiRGPu935BcG/p30Rv51OlAqvytsD8d16caRKWOr41XaI/6I+gbVCarw3WIwE6bAqTC4UZeym1kioom5nstRCYPL9eouRgC1G+hcyvCu9Nd4KCdx2vH8uzSdV4a2pEgSgzfBzMT/58jvBd4w9AtK089pH2X8N9y/v2abu5ghSyYAt9xPrae5UDSmPdwxxQPDadpl99FFUYZOcYccovhfHPD0xr7s9hYAW23kNnb/jwq2XH75Fx8VFh318fdtn18Jh7eyNEPjGlpLWrp5t23q6tmlmZYz+ZwJWUDgg9A0AABA1AJ0BKnQAdAA+USCMRCOiIRgKhgA4BQS2AGhBxz4DzJ6s/Zv69+pf7Tw4FM+U1zN/0vuy9+X/G/tfua/Pf/R9wL9TvO69Vf7lepf9l/2Q96T0a/5z1AP7v/luss9Avy4/3H+En+w/9f90/aV/+3sAf//Ybv6h6DbLPQf8Gl+k4+OHg/tfcEsPdk3Ktsfvoef93mM+t/2b+BP9YfSq9jH7eezf+yTgrQKXfIUHWGxPwA0IIaQj3zPGFzBKPoxmNjzHKJJj18dMGZ4kLEHsAfVau3v6DGmZ+vA6M31pTkPt/jbzXOmUyKQyH8jHGJRDbyJphPIDZjAJ/JLvSIlzKOCWrOCrNfJPl7yH6uhUglcdEIh/LEr8kSJ+x7bswrP4aOjf3P4IhxTqXNUMI5EDNTW3sFAPhGqFr/NCwRaskTvyI8wTJ2sBbkPoCxxJSWYciuavHGhxvTD90td3GR8TjmG6iSmmd5NW538Wk1KGVKq9c0bZLQlbQ1WZ69j2rpT3SfL+TDMRR1D3Ifnym9XnfpLQHlD1eNBz8PDlxK/mXNqv46R7AZjq+5XqJ+Wngg1P0wAA/v8NaOqLpRv8a9LYlWHvsbburU021QXHkHbgM/qTuJigYsFl8fSXtIXckhmszMszJHZEpiHbWaBZUXn5N0bbVZiESxEfs61dt6Bvuz5T0bIMw/sRr+vwLjsSMLmQ6LxkAfK5ILJhiGmsjkELe8+bDBVq+6rkl7Zz3kHlXfzM+0WhCpAGDKY3Nn1QDJwjw/kynIZXrEqwHSoYNqkt4MJUEdDyRwA0pdzOp5xhGNJ2eAzKBr7TILb2NiaYxcQFhZSgs46tlXI7LPMADrtjBjeugO6eu8lZOMZiOeIwzC1Mo1SA1S20ZW8TYyFAyFOzTdXvymQQoe2KPI0n1YKihOfUXXWZkx+gL4jMxsHo9Lz/Vv7X4S3M1JxL9wKzsoKX2woA8Xj+KuRgS8kqb8ky3hrJToj2+/4r5myXKLSHHJj65q2gU+FK0Htb1H3Pb2ilqoBg7IIDrH7srsxI4SoggOENGX9e6Oo6xa8vU0Ofe0OWO8Uyg3aAwJ23adT/0sKpuug73qWeQORCAaDWhiEM09BAi6nPk5BeHM87852b84bzOf1GW8KMpM1Scu+drG8bSvRx/vYPzheXELo9Gc1tzC4zCvxwsTKVS5QV7Z/d+04OBhyD3ysUNiZCZ7TtaobVU0WFAfQlVNHkH70uX2Mk3VDvmd69CUxnYROF0HEcVtTdDhcM4oJbxNzyGMgigmsddLV+mn4GNZKH7Dn/QhSisVUpsH3ZihOAw3xDyjf3MGBw1XYBtcK/5f3z2vWNnfQ6om0MQLCDbXYOBiZ89MUOa4wmS+7o7EVGM/8DhGeCKWMLa7F1D4cU8ERtkVrsSvD06jMnyCP4LTAjsybjMNc9QdOJMd/gN0jLUr6E85DxjSqJeGJOe3nIr6Q3MEy/weUX/dW5qAbHAlxYlskkUIvfEbFEo5HzIgd1sQQEGsXMRPjL3bdJgSYXhtHsA59+5fpwFNKDaj/BtKa7ivONnMMgairBsPf7cKXl+Li4wjiuz4lqoaJDzwSp2GGuEi8MHqGQwHwlE55uby+L57HwBOmtI8DcguG2kD9jXeUESUDQIfK+pffvQxuHTJj8I/wzKI6+JyM8+lsbqQI/QfdoRHKe2+YpWxpvH8VHQHBPX78cTbr/sbnLvfF1gli79rS7p/1FSlTact3Vud7hdNBw2oR7LScY3yahEqL9UzMMe13S0Tei4HblxHV1vCfXoKljGiMldZPPm1/gkk+DUad5pUo1YnvxLwzCGmVTmfsNo0sw6zBDldH6qJyG3Vac7r9PgG1L6ZVAi3rfm+65mfnLx6E6GPljTLwoR8rA/UwDTvqm4ICW4E/XiEOeRN6ubBHtT8AmCJPLXYzrILKX72aO+uyuhYx+i2/FOdOIku8EPGWf2oHf5Ssr7EiLJGiFjJC1MQeVqoPQUqbMXugO9lCJGjglVCA0LjpmnFFpv2XMt8bWkJoLXgrX8tRKqT5RwHf3DkEtlVabsTJgyGdNj3koLU7Wk/toKY1/ZR0vpf42Qijf4/daVLasDuwDdSGSxXeHXS5tGK6QUl56u8Qq7xHfHKeT/Yt9LbGJVr3DS7N8HzfkKGfvTxcTYB+yx4VAHh7NszXEtMr3i785yRlNvl23i1Zkd32SbGoS4nZuLkrs2sC2hZSouj0axnmG2uwUDX3BA7uTA9fjIOrmczuUMkCD0i2zdiQDjO2+9V/4T3SQTEOITKtIEshHBnTfoMXe3/8zXrnLq1oez6qvfNrIgMWBSqP/nArzi+AGub518aMqWUzxuN7rjWdOnBlWmSxhW0P444B8fC4fHFocl9dV+F6ZcJgkQzYL54Dhh7sa7Y2Dv06uPr2HxEf28WmcPSdyd3J54ifTs1BEdvevl9N+lPaHz+ueV3b5KHDM07zCbgzq75b406eMi8DcgtZJRJmUeYDyUyQXypmTKyv078eW51p4dEQ06Twfaelsj1bDTzHZ7Zu6mTG4tRe03TlQJn2nAxayaAl7Yq1UHzIuX13mTvp2M/toFyxDAOjOz3SnKYH94fbEFsNfEPgogLiHInkXgsz/twMojJ5fOy/dH3/UXkE8JjzPdwWN3mhTEOwdEIdhHHvrifQh4MlzPFoZRpNZTCJoCS5g9Re1bALeFpPf0FbMHcbDS4oo9v86wiVlnjSSQ9WoLa2Gxxa0cnzxJn2h63y93C+4sGNHacSjwH1ESij+lIkk3/ri4eYZxVxGrAPDPop/JLD3WoI5tV2mFLsYLeTrm1tuEf6hAfI2SwpLwHoywlUiYPCMw2Y7nm+v4kByEko5an82ZGt6mIU0/5ghOq02YsgqbA/iet0p0CB+H5w3ac6IYJ+mSKfS9pZk0i/UaM7PuvzAyWKF/Hq8PMuUaJE+9ejq0YQDh2BGD4gewaRjez7BS49ZyfNBsssJEAlG/Cq+h6P9pP08z6vv4KN/h8/8e6blpZPKx/MsuWxQnRdR60ayy90dPsvJv4v12+U0oQfGIVEjoBdrnggL+KJHxPX5pedi0pjcwoHb8af4b+dXQ1mco8gnJZOVUqJeSXoCv69AaryL4GgLYNeHI0/heTiBjwitv6cdAzOOiBsqyFwFH6ZPv9z9xIlSp996ppYADLNCeB3ArszRhK+nFReu8DYeD8Vc/+5t+CqAj+mYXfH4yy9qxfX9Fh51pj80x0DT0WxKMqYvW45tx30GwpnOf/ptpz+Zmvm5j9csZCxaL8SVMyoN08KOEjXmL2fFeUsFjp/W3CDhVe7p/wV45bsAYpGQJUBJvHJ4NozVMt77PrdS/HVPZVKP9OOPyWdnmY88j36G3DOIJO9FGh7pOrTbqszBeH+GzkKsbFaLc0dt07nxTb8iuJ0j5GYnBMNwoeCHAE6cmSxqgTgr+639RvQ/JXB+0nQsy/2mOz6M9co0E2WI6YjWuSQwm8ALXZRDGyLNfNzIDp0z7335vz3zLxnrl0mznxvGO+ItQDDD/d1bhxSgMvsxT5K3hw+T/gmB+/Pqi//T9FaFuTkgoiMSAPJpZ5WkaGcTubNigq9HcjpJho8HBsqyp7ODwRbR3nnybtIUgHUoA5K5sum2zeWjcyBmdVSdB+H5RCS3Co3d1mgAI6/DXOHAf6e/v9f9bqFrKAPlHfFZkgPinBXp9de26ctzm3uS2/qHrqmKhI1KgcRWN25L6AREcew+dWGBPzL4DwrOj1sBH5tdrg4qITNpOlLNIqFVLbcglQc1brsScLyqGAJsm+mCVGuaPM4BbtJlayK1UP4BjjQiLnj4Vo58itihby97c8Xh03rGFgKZsYJo3JSfO45gaKXoEIiz836juVTu5QuQMtVl9uDptYfyC/Q0nuZUDGGfhM86knKoRAlwIp5LvViAJO63gg4+3TunDy4CHmYEJ5APfMydUQ/JD/pGw0rSg8ihnLdb6AlNlHScqubDm7z2YRNJW2RF66yPUehNtJFi1Z4Vg20xKFIu4vtZcHx3aFNffDyp888IHczHF35LB76xwucfYUU6DyZ/4b0OIW6EHvYWu8wwXtJfH+LkE4/aYDSwVJPInZWtf7gxxEQFWHmimCPUY6OyaF4qIA3aS2sFHTFvMjyMOED9WlrV44eRfuGIFBD5FBgdYXHOsyRndJtme/SE3ewcswjD2q4ZbmepyogI8tB0jHD9Jxy7P+eoYywP/wBrYXGEJ7+gBHhX+ovxfsDCZhXb5xOhObEWf9GMJE3t1NfpF42cwSuRsYsFbXSv923LgtQBQ5ISiVjp/6LaifQatc6Lf+kVaQ0iTBL/o30T1xL8j4d5I11p9O0/tQ4OL7tZIK0LwhYI1TZrm3+M2+rIhvQvNH9jSoPHwpwzvd4B7ygUgx/lH9SKlYAo9dAoj7SHnSvfOAgTQWzxHDTCaCn3dSxxqi1x+M66pRUQ6cwSmXmugwAADdcToM8PceZlZFhM9CiNZs2N4BrAai2FDC9FPbhjOT0GL7fCp6upniaWQyJ/g7t+1X7jAg0kcIKNcYv49VTs+YFglhkzdesOUj27NunE61LREZOTZnyza6nGIaoT06VZqxpLpmMstgK65OgGqjfL92lxRFeATQgPBkvunLa3SPBKgOuvZoXO4f8P9/8dn/9AeP6FQo7HsSTi4VKLTgADV6Z//86M4PhlfAgmdCVqB3wkk5q3r9kRiyzZH+SEqYkmsEk31sgflz/bUdCaWIYFFXXc3saRTAHwAAAAAAAA" alt="Fulfill Pro"><b>Fulfill Pro</b></a>
+    <nav aria-label="أقسام الموقع"><a href="#services">خدماتنا</a><a href="#how">إزاي بنشتغل</a><a href="#catalog">كتالوج التوريد</a><a href="#partners">منتجات تجارنا</a><a href="#contact">تواصل معانا</a></nav>
+    <a class="btn btn-wa" href="https://wa.me/201288512297?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20Fulfill%20Pro" target="_blank" rel="noopener">واتساب</a>
+  </div>
 </header>
-<div class="bar">
-  <div class="search"><input id="q" type="search" placeholder="دوّر على منتج أو كود…" aria-label="بحث"></div>
-  <div class="chips" id="chips" role="toolbar" aria-label="الأقسام"></div>
-</div>
-<main>
-  <p class="count" id="count"></p>
-  <div class="grid" id="grid"></div>
-  <p class="empty" id="empty">مفيش منتجات مطابقة. ابعتلنا صورة المنتج اللي بتدوّر عليه على واتساب ونجيبهولك.</p>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <span class="kicker">فولفيلمنت متكامل للمتاجر الإلكترونية</span>
+      <h1 id="h1">بيع إنت…<br>و<em>سيبها علينا</em></h1>
+      <p class="lead">بنوفّرلك المنتج، ونخزّنه، ونأكّد الأوردر، ونجهّزه ونغلّفه، ونشحنه لكل محافظات مصر ونحصّل فلوسك — عشان وقتك يروح في البيع مش في التغليف.</p>
+      <div class="ctas">
+        <a class="btn btn-o" href="#catalog">شوف كتالوج المنتجات</a>
+        <a class="btn btn-ghost" href="#services">اعرف خدماتنا</a>
+      </div>
+      <div class="chips"><span>توريد</span><span>تخزين</span><span>تأكيد أوردرات</span><span>تجهيز وتغليف</span><span>شحن وتحصيل</span><span>مرتجعات</span></div>
+    </div>
+    <figure class="hero-art"><img src="https://lh3.googleusercontent.com/d/1IkwSOednEuWLWVCbQuZcghYLnKdROkWB=w1000" alt="صورة توضيحية لتجهيز أوردر في مخزن" referrerpolicy="no-referrer"><figcaption>صورة توضيحية مولّدة بالذكاء الاصطناعي</figcaption></figure>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sh"><small>خدماتنا</small><h2 id="svc-h">كل اللي بعد البيع… علينا إحنا</h2><p>اختار الخدمة اللي محتاجها، أو خلّينا نمسك معاك الأوردر من أوله لآخره.</p></div>
+    <div class="svc">
+      <article class="s feat">
+        <div class="art"><span class="num">01</span>
+          <img src="https://lh3.googleusercontent.com/d/13BAIsPTBBjm0wmc5KpHEoccxGwJ2E3EA=w1000" alt="رسم توضيحي: توريد المنتجات" loading="lazy" referrerpolicy="no-referrer">
+        </div>
+        <div class="tx"><span class="tag">جديد</span><h3>توريد المنتجات</h3><p>مش لاقي منتج تبيعه؟ اختار من كتالوجنا أو ابعتلنا صورة أي منتج، وفريق التوريد يدوّرلك عليه عند الموردين ويرجعلك بالسعر حسب الكمية.</p></div>
+      </article>
+      <article class="s"><div class="art"><span class="num">02</span>
+        <img src="https://lh3.googleusercontent.com/d/1uw_qn9RskkLlvEAeCjv2crlSpJXVRDn7=w1000" alt="رسم توضيحي: تخزين منظم" loading="lazy" referrerpolicy="no-referrer">
+        </div><div class="tx"><h3>تخزين منظّم</h3><p>بضاعتك على أرفف بباركود، وكل قطعة مكانها معروف ومتابَعة على السيستم.</p></div></article>
+      <article class="s"><div class="art"><span class="num">03</span>
+        <svg viewBox="0 0 240 150" aria-hidden="true"><rect x="70" y="10" width="100" height="130" rx="16" fill="#fff"/><rect x="78" y="24" width="84" height="100" rx="8" fill="#eaf4ff"/><rect x="86" y="32" width="56" height="16" rx="8" fill="#1fa855"/><rect x="98" y="54" width="56" height="16" rx="8" fill="#168BFF"/><rect x="86" y="76" width="46" height="16" rx="8" fill="#1fa855"/><circle cx="120" cy="108" r="11" fill="#19C8E8"/><path d="M114 108l4 4 8-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="60" r="20" fill="#FF8A24"/><path d="M32 54c2 8 6 12 14 14l3-4-5-3-2 2c-3-1-5-3-6-6l2-2-3-5z" fill="#07152F"/><circle cx="200" cy="70" r="20" fill="#168BFF"/><text x="200" y="77" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="18" fill="#fff">AI</text></svg>
+        </div><div class="tx"><h3>تأكيد الأوردرات</h3><p>بنأكد كل أوردر قبل ما يتشحن — واتساب وذكاء اصطناعي وفريق كول سنتر. أوردر متأكد = مرتجع أقل.</p></div></article>
+      <article class="s"><div class="art"><span class="num">04</span>
+        <img src="https://lh3.googleusercontent.com/d/15FRLVbFHyqWAanlbBKNl7SLLrwUGD-vV=w1000" alt="رسم توضيحي: تجهيز وتغليف" loading="lazy" referrerpolicy="no-referrer">
+        </div><div class="tx"><h3>تجهيز وتغليف</h3><p>بنلم الأوردر من على الرف ونغلّفه كويس ونطبع بوليصته، وهو جاهز للشحن.</p></div></article>
+      <article class="s"><div class="art"><span class="num">05</span>
+        <img src="https://lh3.googleusercontent.com/d/1QVucY8QpkrRMxXla7zNanYZ8bK_cSueU=w1000" alt="رسم توضيحي: شحن" loading="lazy" referrerpolicy="no-referrer">
+        </div><div class="tx"><h3>شحن لكل المحافظات</h3><p>بنشحن لكل محافظات مصر مع مناديب مختارين بعناية، وتقدر تتابع حالة كل أوردر.</p></div></article>
+      <article class="s"><div class="art"><span class="num">06</span>
+        <img src="https://lh3.googleusercontent.com/d/1gcBbRYlR_Tg5qtVDB6H4IHWkAlyEDCLP=w1000" alt="رسم توضيحي: تحصيل" loading="lazy" referrerpolicy="no-referrer">
+        </div><div class="tx"><h3>تحصيل وتحويل فلوسك</h3><p>بنحصّل قيمة الأوردرات عند الاستلام ونحوّلها لك، مع كشف حساب واضح بكل أوردر.</p></div></article>
+      <article class="s"><div class="art"><span class="num">07</span>
+        <img src="https://lh3.googleusercontent.com/d/1nOyq0dbyFSex8K8uYPNQLlRISL4-QBdy=w1000" alt="رسم توضيحي: مرتجعات" loading="lazy" referrerpolicy="no-referrer">
+        </div><div class="tx"><h3>إدارة المرتجعات</h3><p>المرتجع بيرجع المخزن، بنفحصه ونرجّعه للرف ويتسجل على السيستم.</p></div></article>
+      <article class="s"><div class="art"><span class="num">08</span>
+        <img src="https://lh3.googleusercontent.com/d/1XZ8bZqAcdtRdQChKCOb8XQz5WmRluGGS=w1000" alt="رسم توضيحي: ربط المتجر" loading="lazy" referrerpolicy="no-referrer">
+        </div><div class="tx"><h3>ربط متجرك والسيستم</h3><p>نربط متجرك بالسيستم بتاعنا عشان الأوردرات تنزل لوحدها وتتابعها خطوة بخطوة.</p></div></article>
+      <article class="s feat wide"><div class="art"><span class="num">09</span>
+        <img src="https://lh3.googleusercontent.com/d/1Xk9Z2JNZsxKEEprotQpW08jTeHekGBVH=w1000" alt="رسم توضيحي: استشارات تسويق" loading="lazy" referrerpolicy="no-referrer">
+        </div><div class="tx"><h3>استشارات تسويق</h3><p>بنساعدك تختار المنتج وتعرضه صح وتوصل لعملاء أكتر.</p></div></article>
+    </div>
+    <div class="why">
+      <div class="why-tx"><small>ليه عاملين كتالوج التوريد؟</small><h3>عشان تلاقي منتجك من غير لف</h3>
+      <p>بنجمّع في الكتالوج منتجات مطلوبة من موردين موثوقين، عشان أي تاجر أو مسوّق يدخل يشوف ويختار. لو المنتج اللي عايزه مش موجود، ابعتلنا صورته — ولو قدرنا نوفّره هنوفّره ونخزّنه ونشحنه لعملائك.</p></div>
+      <div class="why-act"><a class="btn btn-o" href="#catalog">تصفّح كتالوج التوريد</a><a class="btn btn-line" href="#partners">منتجات تجارنا للمسوقين</a></div>
+    </div>
+    <p class="note">الصور توضيحية مولّدة بالذكاء الاصطناعي، مش صور من مخزننا. الأسعار بتتحدد لكل تاجر حسب حجم الشحنات — كلّمنا ونبعتلك العرض.</p>
+  </div>
+</section>
+
+<section class="steps-sec" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sh"><small>إزاي بنشتغل</small><h2 id="how-h">من المورد لباب عميلك في 4 خطوات</h2><p>إنت بتركّز في الإعلان والبيع، والباقي بيمشي عندنا.</p></div>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>اختار منتجك</h3><p>من كتالوجنا أو ابعت بضاعتك على مخزننا.</p></div>
+      <div class="step"><b>2</b><h3>الأوردر ينزل</h3><p>من متجرك أو صفحتك، ونأكده مع العميل قبل الشحن.</p></div>
+      <div class="step"><b>3</b><h3>نجهّز ونشحن</h3><p>نغلّف الأوردر ونسلّمه للمندوب لأي محافظة.</p></div>
+      <div class="step"><b>4</b><h3>فلوسك توصلك</h3><p>نحصّل ونحوّل لك مع كشف حساب بكل أوردر.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="catalog" aria-labelledby="cat-h">
+  <div class="wrap">
+    <div class="sh"><small>كتالوج التوريد</small><h2 id="cat-h">منتجات جاهزة تبيعها</h2><p>اختار المنتج واضغط «تواصل واتساب» — نرجعلك بالسعر حسب الكمية. <span id="updated"></span></p></div>
+    <div class="bar">
+      <div class="search"><input id="q" type="search" placeholder="دوّر على منتج أو كود…" aria-label="بحث في المنتجات"></div>
+      <div class="cats" id="cats" role="toolbar" aria-label="الأقسام"></div>
+    </div>
+    <p class="count" id="count">جاري تحميل المنتجات…</p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty">مفيش منتجات مطابقة. ابعتلنا صورة المنتج اللي بتدوّر عليه على واتساب ونجيبهولك.</p>
+  </div>
+</section>
+
+<section id="partners" class="partners-sec" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="sh"><small>للمسوّقين</small><h2 id="p-h">منتجات تجار Fulfill Pro</h2><p>منتجات موجودة فعلًا في مخزننا وبتاعة تجار شغالين معانا. تقدر تشتغل عليها وتسوّقها من غير ما تدفع تمن البضاعة — إحنا بنأكد ونشحن ونحصّل.</p></div>
+    <div class="p-hero"><figure><img src="https://lh3.googleusercontent.com/d/19DtsXZfsKZgT6mqubyi85xxANcAGoJw_=w1000" alt="صورة توضيحية لمسوّقة بتصوّر منتج" loading="lazy" referrerpolicy="no-referrer"><figcaption class="aicap">صورة توضيحية مولّدة بالذكاء الاصطناعي</figcaption></figure><div class="perks">
+      <div class="perk"><b>1</b><h3>مش هتشتري بضاعة</h3><p>البضاعة موجودة عندنا في المخزن، إنت بتسوّق بس.</p></div>
+      <div class="perk"><b>2</b><h3>إحنا بنكمّل الأوردر</h3><p>تأكيد وتغليف وشحن وتحصيل علينا.</p></div>
+      <div class="perk"><b>3</b><h3>اختار واتكلم معانا</h3><p>اضغط على المنتج ونبعتلك التفاصيل وطريقة الشغل.</p></div>
+    </div></div>
+    <div class="bar" style="top:64px"><div class="search"><input id="q2" type="search" placeholder="دوّر في منتجات التجار…" aria-label="بحث في منتجات التجار"></div><div class="cats" id="cats2" role="toolbar" aria-label="أقسام منتجات التجار"></div></div>
+    <p class="count" id="count2"></p>
+    <div class="grid" id="grid2"></div>
+    <div class="soon" id="soon2"><h3>المنتجات بتتنزل قريب</h3><p>بنجهّز دلوقتي أول دفعة من منتجات تجارنا. ابعتلنا على واتساب ونبلغك أول ما تنزل.</p><a class="btn btn-wa" href="https://wa.me/201288512297?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D8%B3%D9%88%D9%91%D9%82%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%BA%D9%84%20%D8%B9%D9%84%D9%89%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%AA%D8%AC%D8%A7%D8%B1%20Fulfill%20Pro" target="_blank" rel="noopener">بلّغني أول ما تنزل</a></div>
+    <p class="empty" id="empty2">مفيش منتجات مطابقة.</p>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0" aria-labelledby="c-h">
+  <div class="wrap">
+    <div class="cta">
+      <div><h2 id="c-h">جاهز تبيع من غير صداع؟</h2><p>كلّمنا على واتساب وقولنا محتاج إيه — فولفيلمنت كامل، شحن بس، تخزين، أو توريد منتج.</p></div>
+      <div class="act">
+        <a class="btn btn-n" href="https://wa.me/201288512297?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20Fulfill%20Pro" target="_blank" rel="noopener">كلّمنا واتساب · <span style="direction:ltr">01288512297</span></a>
+        <a class="btn btn-o" href="#catalog">تصفّح المنتجات</a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
+
 <footer>
-  <p><b>Fulfill Pro</b> — بنوفّر المنتج، ونخزّنه، ونجهّز الأوردر، ونشحنه لكل محافظات مصر.</p>
-  <p>واتساب: <span class="num">01288512297</span></p>
-  <p style="font-size:13px;opacity:.75">الصور للتوضيح، والمواصفات النهائية والأسعار بتتأكد مع كل طلب.</p>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="#top" style="color:#fff;margin-bottom:10px"><img src="data:image/webp;base64,UklGRoISAABXRUJQVlA4WAoAAAAQAAAAcwAAcwAAQUxQSGgEAAABkEVt/9lI/7RjT3eWY6xt27Zt2zYG693h2rzy9sxiPHNs215vkTb/i7Zpmvz+5+xlREwA+p9JmVhJWrZxcnJsKbE2FRHAwrHnpFWHLt158Vb6+bP07cu7lw+vmdLb2ZICy8Jz3PaATxnVv2nMmv5TkxkavGtiW0uArLotux5eLsOcyyujAlb3tAHFyGO+f8J3bPCfKSFL2hpDYd7nQGg95mlj2LGBlhBYDPFOlmEeKzIuj7QWmkk/7wwa81yde2WImaDa7k9UYgGq0o53ogRjO+/9HyxQ2edlEoF09ivDAq6+0YsSgNl0qQILmg5bYMm7FnvysOBLjjryrN31Rgzgz1tdedX3hRyDqHwzlOINNUKqxkAy4RNFPKHGRWBA46eLeUGNi8KgJk0X82FEBAY2fhJluL5SDG7EMIO1e6GGh3nbzUAtrssxwPQdJ4OY7WnCIP86YWWI6XkY6LLFIu46SzHYkX04s/FTwEUHOnBEzSvHgNetEnHj9QGDHt6VE5P9f2CTn7Hgol8iBj57JAcW3kro1P62+g3JxOAXjtfL3JuGT+1vo0+fZEzA3OF6GB2QkYA+Z8rOPRQTMaYzu/n1ZPi5hmJj5c+QAT+SsOmagAmZPYDNsh+k+LuF0mVxnSEFvm+ryzMcEzOxi65x5eSon62D2i4jB31UrM0iABP0sZ02x08kifLS1jODJEVDtU2qJknTfG2rf5NEvkMLdYgmCXPBWMPkEibqLUsNqztkeSXRkLwky8fWGi3fkuWbq0YbKVmiPTWcPpMlri25HKVkifbUaPmWLGGuGpJXZPnYRsP6LlleN9MwvUyW21YaosM0SRgfYw205g9JFLsoLVNqSPJ9IdLaO4skxcO1OYeSJKadNstgkjy110btkpNDdUKsDU2sJEfjPKSzbRQ5Urrrsgwgx2N7XWjVL1LIdlAseqaQIm8IYmkTQornDmzQkiYy/N5EsWobRoaE7oi18TEFCVS+5uzQwAwSFI5BelpeVsHH3LLTB43Mha9sKtLb6ooKOuaWRD80JB26gvGIQ7PjMtiUflZcoE6fYYvtjTgVLauGrHGTETdIcoOGS32vFeK6Zxhc8YMR59T8EqiqV4u5Q5ZHf8H0z9sOGdLxlhIi9VMPZNiubxiAPvdFhh4aDk/8eGRwamI8NOmzxYZDoulJsGQtNEZ8FE+PhyR9oQnip3hiBBzxs40RX6lhb2kY1J/HiRGPu935BcG/p30Rv51OlAqvytsD8d16caRKWOr41XaI/6I+gbVCarw3WIwE6bAqTC4UZeym1kioom5nstRCYPL9eouRgC1G+hcyvCu9Nd4KCdx2vH8uzSdV4a2pEgSgzfBzMT/58jvBd4w9AtK089pH2X8N9y/v2abu5ghSyYAt9xPrae5UDSmPdwxxQPDadpl99FFUYZOcYccovhfHPD0xr7s9hYAW23kNnb/jwq2XH75Fx8VFh318fdtn18Jh7eyNEPjGlpLWrp5t23q6tmlmZYz+ZwJWUDgg9A0AABA1AJ0BKnQAdAA+USCMRCOiIRgKhgA4BQS2AGhBxz4DzJ6s/Zv69+pf7Tw4FM+U1zN/0vuy9+X/G/tfua/Pf/R9wL9TvO69Vf7lepf9l/2Q96T0a/5z1AP7v/luss9Avy4/3H+En+w/9f90/aV/+3sAf//Ybv6h6DbLPQf8Gl+k4+OHg/tfcEsPdk3Ktsfvoef93mM+t/2b+BP9YfSq9jH7eezf+yTgrQKXfIUHWGxPwA0IIaQj3zPGFzBKPoxmNjzHKJJj18dMGZ4kLEHsAfVau3v6DGmZ+vA6M31pTkPt/jbzXOmUyKQyH8jHGJRDbyJphPIDZjAJ/JLvSIlzKOCWrOCrNfJPl7yH6uhUglcdEIh/LEr8kSJ+x7bswrP4aOjf3P4IhxTqXNUMI5EDNTW3sFAPhGqFr/NCwRaskTvyI8wTJ2sBbkPoCxxJSWYciuavHGhxvTD90td3GR8TjmG6iSmmd5NW538Wk1KGVKq9c0bZLQlbQ1WZ69j2rpT3SfL+TDMRR1D3Ifnym9XnfpLQHlD1eNBz8PDlxK/mXNqv46R7AZjq+5XqJ+Wngg1P0wAA/v8NaOqLpRv8a9LYlWHvsbburU021QXHkHbgM/qTuJigYsFl8fSXtIXckhmszMszJHZEpiHbWaBZUXn5N0bbVZiESxEfs61dt6Bvuz5T0bIMw/sRr+vwLjsSMLmQ6LxkAfK5ILJhiGmsjkELe8+bDBVq+6rkl7Zz3kHlXfzM+0WhCpAGDKY3Nn1QDJwjw/kynIZXrEqwHSoYNqkt4MJUEdDyRwA0pdzOp5xhGNJ2eAzKBr7TILb2NiaYxcQFhZSgs46tlXI7LPMADrtjBjeugO6eu8lZOMZiOeIwzC1Mo1SA1S20ZW8TYyFAyFOzTdXvymQQoe2KPI0n1YKihOfUXXWZkx+gL4jMxsHo9Lz/Vv7X4S3M1JxL9wKzsoKX2woA8Xj+KuRgS8kqb8ky3hrJToj2+/4r5myXKLSHHJj65q2gU+FK0Htb1H3Pb2ilqoBg7IIDrH7srsxI4SoggOENGX9e6Oo6xa8vU0Ofe0OWO8Uyg3aAwJ23adT/0sKpuug73qWeQORCAaDWhiEM09BAi6nPk5BeHM87852b84bzOf1GW8KMpM1Scu+drG8bSvRx/vYPzheXELo9Gc1tzC4zCvxwsTKVS5QV7Z/d+04OBhyD3ysUNiZCZ7TtaobVU0WFAfQlVNHkH70uX2Mk3VDvmd69CUxnYROF0HEcVtTdDhcM4oJbxNzyGMgigmsddLV+mn4GNZKH7Dn/QhSisVUpsH3ZihOAw3xDyjf3MGBw1XYBtcK/5f3z2vWNnfQ6om0MQLCDbXYOBiZ89MUOa4wmS+7o7EVGM/8DhGeCKWMLa7F1D4cU8ERtkVrsSvD06jMnyCP4LTAjsybjMNc9QdOJMd/gN0jLUr6E85DxjSqJeGJOe3nIr6Q3MEy/weUX/dW5qAbHAlxYlskkUIvfEbFEo5HzIgd1sQQEGsXMRPjL3bdJgSYXhtHsA59+5fpwFNKDaj/BtKa7ivONnMMgairBsPf7cKXl+Li4wjiuz4lqoaJDzwSp2GGuEi8MHqGQwHwlE55uby+L57HwBOmtI8DcguG2kD9jXeUESUDQIfK+pffvQxuHTJj8I/wzKI6+JyM8+lsbqQI/QfdoRHKe2+YpWxpvH8VHQHBPX78cTbr/sbnLvfF1gli79rS7p/1FSlTact3Vud7hdNBw2oR7LScY3yahEqL9UzMMe13S0Tei4HblxHV1vCfXoKljGiMldZPPm1/gkk+DUad5pUo1YnvxLwzCGmVTmfsNo0sw6zBDldH6qJyG3Vac7r9PgG1L6ZVAi3rfm+65mfnLx6E6GPljTLwoR8rA/UwDTvqm4ICW4E/XiEOeRN6ubBHtT8AmCJPLXYzrILKX72aO+uyuhYx+i2/FOdOIku8EPGWf2oHf5Ssr7EiLJGiFjJC1MQeVqoPQUqbMXugO9lCJGjglVCA0LjpmnFFpv2XMt8bWkJoLXgrX8tRKqT5RwHf3DkEtlVabsTJgyGdNj3koLU7Wk/toKY1/ZR0vpf42Qijf4/daVLasDuwDdSGSxXeHXS5tGK6QUl56u8Qq7xHfHKeT/Yt9LbGJVr3DS7N8HzfkKGfvTxcTYB+yx4VAHh7NszXEtMr3i785yRlNvl23i1Zkd32SbGoS4nZuLkrs2sC2hZSouj0axnmG2uwUDX3BA7uTA9fjIOrmczuUMkCD0i2zdiQDjO2+9V/4T3SQTEOITKtIEshHBnTfoMXe3/8zXrnLq1oez6qvfNrIgMWBSqP/nArzi+AGub518aMqWUzxuN7rjWdOnBlWmSxhW0P444B8fC4fHFocl9dV+F6ZcJgkQzYL54Dhh7sa7Y2Dv06uPr2HxEf28WmcPSdyd3J54ifTs1BEdvevl9N+lPaHz+ueV3b5KHDM07zCbgzq75b406eMi8DcgtZJRJmUeYDyUyQXypmTKyv078eW51p4dEQ06Twfaelsj1bDTzHZ7Zu6mTG4tRe03TlQJn2nAxayaAl7Yq1UHzIuX13mTvp2M/toFyxDAOjOz3SnKYH94fbEFsNfEPgogLiHInkXgsz/twMojJ5fOy/dH3/UXkE8JjzPdwWN3mhTEOwdEIdhHHvrifQh4MlzPFoZRpNZTCJoCS5g9Re1bALeFpPf0FbMHcbDS4oo9v86wiVlnjSSQ9WoLa2Gxxa0cnzxJn2h63y93C+4sGNHacSjwH1ESij+lIkk3/ri4eYZxVxGrAPDPop/JLD3WoI5tV2mFLsYLeTrm1tuEf6hAfI2SwpLwHoywlUiYPCMw2Y7nm+v4kByEko5an82ZGt6mIU0/5ghOq02YsgqbA/iet0p0CB+H5w3ac6IYJ+mSKfS9pZk0i/UaM7PuvzAyWKF/Hq8PMuUaJE+9ejq0YQDh2BGD4gewaRjez7BS49ZyfNBsssJEAlG/Cq+h6P9pP08z6vv4KN/h8/8e6blpZPKx/MsuWxQnRdR60ayy90dPsvJv4v12+U0oQfGIVEjoBdrnggL+KJHxPX5pedi0pjcwoHb8af4b+dXQ1mco8gnJZOVUqJeSXoCv69AaryL4GgLYNeHI0/heTiBjwitv6cdAzOOiBsqyFwFH6ZPv9z9xIlSp996ppYADLNCeB3ArszRhK+nFReu8DYeD8Vc/+5t+CqAj+mYXfH4yy9qxfX9Fh51pj80x0DT0WxKMqYvW45tx30GwpnOf/ptpz+Zmvm5j9csZCxaL8SVMyoN08KOEjXmL2fFeUsFjp/W3CDhVe7p/wV45bsAYpGQJUBJvHJ4NozVMt77PrdS/HVPZVKP9OOPyWdnmY88j36G3DOIJO9FGh7pOrTbqszBeH+GzkKsbFaLc0dt07nxTb8iuJ0j5GYnBMNwoeCHAE6cmSxqgTgr+639RvQ/JXB+0nQsy/2mOz6M9co0E2WI6YjWuSQwm8ALXZRDGyLNfNzIDp0z7335vz3zLxnrl0mznxvGO+ItQDDD/d1bhxSgMvsxT5K3hw+T/gmB+/Pqi//T9FaFuTkgoiMSAPJpZ5WkaGcTubNigq9HcjpJho8HBsqyp7ODwRbR3nnybtIUgHUoA5K5sum2zeWjcyBmdVSdB+H5RCS3Co3d1mgAI6/DXOHAf6e/v9f9bqFrKAPlHfFZkgPinBXp9de26ctzm3uS2/qHrqmKhI1KgcRWN25L6AREcew+dWGBPzL4DwrOj1sBH5tdrg4qITNpOlLNIqFVLbcglQc1brsScLyqGAJsm+mCVGuaPM4BbtJlayK1UP4BjjQiLnj4Vo58itihby97c8Xh03rGFgKZsYJo3JSfO45gaKXoEIiz836juVTu5QuQMtVl9uDptYfyC/Q0nuZUDGGfhM86knKoRAlwIp5LvViAJO63gg4+3TunDy4CHmYEJ5APfMydUQ/JD/pGw0rSg8ihnLdb6AlNlHScqubDm7z2YRNJW2RF66yPUehNtJFi1Z4Vg20xKFIu4vtZcHx3aFNffDyp888IHczHF35LB76xwucfYUU6DyZ/4b0OIW6EHvYWu8wwXtJfH+LkE4/aYDSwVJPInZWtf7gxxEQFWHmimCPUY6OyaF4qIA3aS2sFHTFvMjyMOED9WlrV44eRfuGIFBD5FBgdYXHOsyRndJtme/SE3ewcswjD2q4ZbmepyogI8tB0jHD9Jxy7P+eoYywP/wBrYXGEJ7+gBHhX+ovxfsDCZhXb5xOhObEWf9GMJE3t1NfpF42cwSuRsYsFbXSv923LgtQBQ5ISiVjp/6LaifQatc6Lf+kVaQ0iTBL/o30T1xL8j4d5I11p9O0/tQ4OL7tZIK0LwhYI1TZrm3+M2+rIhvQvNH9jSoPHwpwzvd4B7ygUgx/lH9SKlYAo9dAoj7SHnSvfOAgTQWzxHDTCaCn3dSxxqi1x+M66pRUQ6cwSmXmugwAADdcToM8PceZlZFhM9CiNZs2N4BrAai2FDC9FPbhjOT0GL7fCp6upniaWQyJ/g7t+1X7jAg0kcIKNcYv49VTs+YFglhkzdesOUj27NunE61LREZOTZnyza6nGIaoT06VZqxpLpmMstgK65OgGqjfL92lxRFeATQgPBkvunLa3SPBKgOuvZoXO4f8P9/8dn/9AeP6FQo7HsSTi4VKLTgADV6Z//86M4PhlfAgmdCVqB3wkk5q3r9kRiyzZH+SEqYkmsEk31sgflz/bUdCaWIYFFXXc3saRTAHwAAAAAAAA" alt="" width="40" height="40"><b>Fulfill Pro</b></a><p>فولفيلمنت متكامل للمتاجر الإلكترونية: توريد • تخزين • تجهيز وتغليف • شحن وتحصيل • مرتجعات.</p></div>
+      <div><h4>تواصل معانا</h4><p>واتساب: <span class="ltr">01288512297</span></p><p>إيميل: <span class="ltr">fullfilpro403@gmail.com</span></p><p>حلمية الزيتون، القاهرة</p></div>
+      <div><h4>مواعيد العمل</h4><p>السبت – الخميس</p><p>12 الضهر – 9 بالليل</p><p>الجمعة إجازة</p></div>
+    </div>
+    <p class="copy">© Fulfill Pro — صور المنتجات للتوضيح، والمواصفات والأسعار النهائية بتتأكد مع كل طلب.</p>
+  </div>
 </footer>
+
+<a class="fab" href="https://wa.me/201288512297" target="_blank" rel="noopener" aria-label="كلّمنا واتساب"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg></a>
+
 <script>
 {
-const WA="201288512297";
+const WA="201288512297",SHEET="1EIqJE_RWWiMMxx3kUFaNvxlc8n92dpeGkrT7LQ_GTGo";
 const PIC='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><path d="M8 22l24-12 24 12v22L32 56 8 44z"/><path d="M8 22l24 12 24-12M32 34v22"/></svg>';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let all=[],cat="الكل";
-const grid=document.getElementById("grid"),q=document.getElementById("q"),chips=document.getElementById("chips");
-function card(p){
-  const msg=encodeURIComponent(`السلام عليكم، محتاج أعرف تفاصيل عن المنتج ده من كتالوج Fulfill Pro:\n${p.name}\nكود: ${p.code}`);
-  const img=p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">`:PIC;
-  const tag=p.cat==="موسم رمضان"?'<span class="tag">موسم رمضان</span>':"";
-  return `<article class="card"><div class="ph">${img}<span class="code">${esc(p.code)}</span>${tag}</div><div class="body"><h3>${esc(p.name)}</h3><p>${esc(p.spec)}</p><a class="wa" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">تواصل واتساب</a></div></article>`;
+function csv(t){const R=[];let r=[],f="",Q=false;for(let i=0;i<t.length;i++){const c=t[i];if(Q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else Q=false}else f+=c}else if(c=='"')Q=true;else if(c==','){r.push(f);f=""}else if(c=='\n'){r.push(f);R.push(r);r=[];f=""}else if(c!='\r')f+=c}if(f||r.length){r.push(f);R.push(r)}return R}
+function setup(o){
+  let all=[],cat="الكل";
+  const grid=document.getElementById(o.grid),q=document.getElementById(o.q),cats=document.getElementById(o.cats),cnt=document.getElementById(o.count),emp=document.getElementById(o.empty);
+  const card=p=>{
+    const msg=encodeURIComponent(o.msg(p));
+    const img=p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer">`:PIC;
+    const tag=p.cat==="موسم رمضان"?'<span class="tag2">موسم رمضان</span>':"";
+    return `<article class="card"><div class="ph">${img}<span class="code">${esc(p.code)}</span>${tag}${o.badge?`<span class="badge">${o.badge}</span>`:""}</div><div class="cb"><h3>${esc(p.name)}</h3><p>${esc(p.spec)}${p.note?`<br><b>${esc(p.note)}</b>`:""}</p><a class="wa ${o.alt?"alt":""}" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">${o.btn}</a></div></article>`;
+  };
+  const render=()=>{
+    const t=q.value.trim().toLowerCase();
+    const list=all.filter(p=>(cat==="الكل"||p.cat===cat)&&(!t||(p.name+" "+p.code+" "+p.spec).toLowerCase().includes(t)));
+    grid.innerHTML=list.map(card).join("");
+    cnt.textContent=all.length?`${list.length} منتج`:"";
+    emp.style.display=all.length&&!list.length?"block":"none";
+  };
+  const catsRender=()=>{const cs=["الكل",...new Set(all.map(p=>p.cat))];cats.innerHTML=cs.map(c=>`<button type="button" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");};
+  cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;catsRender();render();});
+  q.addEventListener("input",render);
+  fetch(`https://docs.google.com/spreadsheets/d/${SHEET}/gviz/tq?tqx=out:csv&sheet=${o.sheet}&t=${Date.now()}`).then(r=>r.text()).then(t=>{
+    const rows=csv(t),h=rows[0].map(x=>x.trim()),ix=k=>h.indexOf(k),g=(r,k)=>ix(k)>=0?(r[ix(k)]||"").trim():"";
+    if(o.upd){const u=g(rows[1]||[],"updated");if(u)document.getElementById(o.upd).textContent=`(آخر تحديث: ${u})`;}
+    all=rows.slice(1).filter(r=>g(r,"code")&&g(r,"show")!=="لا").map(r=>({code:g(r,"code"),name:g(r,"name"),cat:g(r,"category"),spec:g(r,"spec"),note:g(r,"note"),img:g(r,"image_id")?`https://lh3.googleusercontent.com/d/${g(r,"image_id")}=w600`:""}));
+    if(!all.length&&o.soon){document.getElementById(o.soon).style.display="block";q.closest(".bar").style.display="none";}
+    catsRender();render();
+  }).catch(()=>{if(o.soon){document.getElementById(o.soon).style.display="block";q.closest(".bar").style.display="none";}else{cnt.textContent="";emp.style.display="block";}});
 }
-function render(){
-  const t=q.value.trim().toLowerCase();
-  const list=all.filter(p=>(cat==="الكل"||p.cat===cat)&&(!t||(p.name+" "+p.code+" "+p.spec).toLowerCase().includes(t)));
-  grid.innerHTML=list.map(card).join("");
-  document.getElementById("count").textContent=`${list.length} منتج`;
-  document.getElementById("empty").style.display=list.length?"none":"block";
-}
-function chipsRender(){
-  const cats=["الكل",...new Set(all.map(p=>p.cat))];
-  chips.innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
-}
-chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;chipsRender();render();});
-q.addEventListener("input",render);
-const SHEET="1EIqJE_RWWiMMxx3kUFaNvxlc8n92dpeGkrT7LQ_GTGo";
-function csv(t){const R=[];let r=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){r.push(f);f=""}else if(c=='\n'){r.push(f);R.push(r);r=[];f=""}else if(c!='\r')f+=c}if(f||r.length){r.push(f);R.push(r)}return R}
-fetch(`https://docs.google.com/spreadsheets/d/${SHEET}/gviz/tq?tqx=out:csv&gid=0&t=${Date.now()}`).then(r=>r.text()).then(t=>{
-  const rows=csv(t);const h=rows[0].map(x=>x.trim());const ix=k=>h.indexOf(k);
-  const upd=(rows[1]||[])[ix("updated")]||"";
-  all=rows.slice(1).filter(r=>r[ix("code")]&&(r[ix("show")]||"").trim()!=="لا").map(r=>({code:r[ix("code")],name:r[ix("name")],cat:r[ix("category")],spec:r[ix("spec")],img:r[ix("image_id")]?`https://lh3.googleusercontent.com/d/${r[ix("image_id")]}=w600`:""}));
-  document.getElementById("nTotal").textContent=`${all.length} منتج`;
-  document.getElementById("updated").textContent=upd?`آخر تحديث: ${upd}`:"";
-  chipsRender();render();
-}).catch(()=>{grid.innerHTML="";document.getElementById("empty").style.display="block";});
+setup({sheet:"catalog",grid:"grid",q:"q",cats:"cats",count:"count",empty:"empty",upd:"updated",btn:"تواصل واتساب",msg:p=>`السلام عليكم، محتاج أعرف تفاصيل عن المنتج ده من كتالوج Fulfill Pro:\n${p.name}\nكود: ${p.code}`});
+setup({sheet:"partners",grid:"grid2",q:"q2",cats:"cats2",count:"count2",empty:"empty2",soon:"soon2",badge:"متاح للمسوقين",alt:true,btn:"اشتغل عليه كمسوّق",msg:p=>`السلام عليكم، أنا مسوّق وعايز أشتغل على المنتج ده من منتجات تجار Fulfill Pro:\n${p.name}\nكود: ${p.code}`});
 }
 </script>
 </body>
