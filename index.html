@@ -178,7 +178,16 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-t
 .fab svg{width:30px;height:30px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
-</head>
+<style>
+.sh small .num{display:inline-grid;place-items:center;min-width:34px;height:24px;margin-inline-end:8px;border-radius:8px;background:var(--navy);color:var(--cyan);font-size:12px;letter-spacing:1px;font-family:ui-monospace,monospace}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.stats div{flex:1 1 140px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px 14px}.stats b{display:block;font-size:24px;color:#fff;line-height:1.2}.stats b em{font-style:normal;color:var(--orange)}.stats span{font-size:13px;color:#a9b8d4}
+.ticker{background:var(--navy);border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);overflow:hidden;padding:12px 0;direction:ltr}.ticker .tk{display:flex;gap:10px;width:max-content;animation:tk 28s linear infinite}.ticker span{direction:rtl;white-space:nowrap;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}.ticker span:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.p1{background:rgba(22,139,255,.15);color:#5fb0ff}.p2{background:rgba(25,200,232,.15);color:#19C8E8}.p3{background:rgba(255,138,36,.15);color:#FF8A24}.p4{background:rgba(168,120,255,.16);color:#b79bff}.p5{background:rgba(38,201,120,.15);color:#3ddc8f}.p6{background:rgba(255,214,64,.15);color:#ffd640}.p7{background:rgba(255,90,90,.15);color:#ff7a7a}
+@keyframes tk{to{transform:translateX(-50%)}}
+.track{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:0 10px 30px rgba(7,21,47,.08);max-width:520px;margin-inline:auto;color:var(--ink)}.track .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.track .top b{font-size:16px}.track .top small{color:var(--mut);font-size:12px}.track ol{list-style:none;margin:0;padding:0}.track li{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px dashed var(--line);font-size:14px}.track li:first-child{border-top:0}.track li i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px;color:#fff;background:#3ddc8f;flex:none}.track li.now i{background:var(--orange);box-shadow:0 0 0 5px rgba(255,138,36,.2)}.track li.next{color:var(--mut)}.track li.next i{background:var(--line)}.track .note{margin-top:10px;font-size:12px;color:var(--mut)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.ticker .tk{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style></head>
 <body>
 
 <header class="nav">
@@ -200,15 +209,16 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-t
         <a class="btn btn-o" href="#catalog">شوف كتالوج المنتجات</a>
         <a class="btn btn-ghost" href="#services">اعرف خدماتنا</a>
       </div>
-      <div class="chips"><span>توريد</span><span>تخزين</span><span>تأكيد أوردرات</span><span>تجهيز وتغليف</span><span>شحن وتحصيل</span><span>مرتجعات</span></div>
+      <div class="stats"><div><b>حتى <em>1,200</em></b><span>أوردر في اليوم طاقة تشغيل</span></div><div><b>27</b><span>محافظة بنشحن ليها</span></div><div><b>9</b><span>خدمات تحت سقف واحد</span></div></div><div class="chips"><span>توريد</span><span>تخزين</span><span>تأكيد أوردرات</span><span>تجهيز وتغليف</span><span>شحن وتحصيل</span><span>مرتجعات</span></div>
     </div>
     <figure class="hero-art"><img src="https://lh3.googleusercontent.com/d/1IkwSOednEuWLWVCbQuZcghYLnKdROkWB=w1000" alt="صورة توضيحية لتجهيز أوردر في مخزن" referrerpolicy="no-referrer"><figcaption>صورة توضيحية مولّدة بالذكاء الاصطناعي</figcaption></figure>
   </div>
 </section>
+<div class="ticker" aria-hidden="true"><div class="tk"><span class="p1">اتأكد</span><span class="p2">في التجهيز</span><span class="p3">اتشحن</span><span class="p4">مع المندوب</span><span class="p5">اتسلّم</span><span class="p6">اتحصّل</span><span class="p7">مرتجع للرف</span><span class="p1">اتأكد</span><span class="p2">في التجهيز</span><span class="p3">اتشحن</span><span class="p4">مع المندوب</span><span class="p5">اتسلّم</span><span class="p6">اتحصّل</span><span class="p7">مرتجع للرف</span><span class="p1">اتأكد</span><span class="p2">في التجهيز</span><span class="p3">اتشحن</span><span class="p4">مع المندوب</span><span class="p5">اتسلّم</span><span class="p6">اتحصّل</span><span class="p7">مرتجع للرف</span><span class="p1">اتأكد</span><span class="p2">في التجهيز</span><span class="p3">اتشحن</span><span class="p4">مع المندوب</span><span class="p5">اتسلّم</span><span class="p6">اتحصّل</span><span class="p7">مرتجع للرف</span></div></div>
 
 <section id="services" aria-labelledby="svc-h">
   <div class="wrap">
-    <div class="sh"><small>خدماتنا</small><h2 id="svc-h">كل اللي بعد البيع… علينا إحنا</h2><p>اختار الخدمة اللي محتاجها، أو خلّينا نمسك معاك الأوردر من أوله لآخره.</p></div>
+    <div class="sh"><small><b class="num">01</b>خدماتنا</small><h2 id="svc-h">كل اللي بعد البيع… علينا إحنا</h2><p>اختار الخدمة اللي محتاجها، أو خلّينا نمسك معاك الأوردر من أوله لآخره.</p></div>
     <div class="svc">
       <article class="s feat">
         <div class="art"><span class="num">01</span>
@@ -252,19 +262,19 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-t
 
 <section class="steps-sec" id="how" aria-labelledby="how-h">
   <div class="wrap">
-    <div class="sh"><small>إزاي بنشتغل</small><h2 id="how-h">من المورد لباب عميلك في 4 خطوات</h2><p>إنت بتركّز في الإعلان والبيع، والباقي بيمشي عندنا.</p></div>
+    <div class="sh"><small><b class="num">02</b>إزاي بنشتغل</small><h2 id="how-h">من المورد لباب عميلك في 4 خطوات</h2><p>إنت بتركّز في الإعلان والبيع، والباقي بيمشي عندنا.</p></div>
     <div class="steps">
       <div class="step"><b>1</b><h3>اختار منتجك</h3><p>من كتالوجنا أو ابعت بضاعتك على مخزننا.</p></div>
       <div class="step"><b>2</b><h3>الأوردر ينزل</h3><p>من متجرك أو صفحتك، ونأكده مع العميل قبل الشحن.</p></div>
       <div class="step"><b>3</b><h3>نجهّز ونشحن</h3><p>نغلّف الأوردر ونسلّمه للمندوب لأي محافظة.</p></div>
       <div class="step"><b>4</b><h3>فلوسك توصلك</h3><p>نحصّل ونحوّل لك مع كشف حساب بكل أوردر.</p></div>
     </div>
-  </div>
+  <div class="track rv"><div class="top"><b>رحلة أوردر عندنا</b><small>شكل توضيحي</small></div><ol><li><i>✓</i>الأوردر نزل من متجرك</li><li><i>✓</i>اتأكد مع العميل</li><li><i>✓</i>اتجهّز واتغلّف</li><li class="now"><i>●</i>مع المندوب في الطريق</li><li class="next"><i></i>اتسلّم واتحصّل</li><li class="next"><i></i>فلوسك اتحوّلتلك بكشف حساب</li></ol><div class="note">المثال ده للتوضيح بس، مش بيانات حقيقية.</div></div></div>
 </section>
 
 <section id="catalog" aria-labelledby="cat-h">
   <div class="wrap">
-    <div class="sh"><small>كتالوج التوريد</small><h2 id="cat-h">منتجات جاهزة تبيعها</h2><p>اختار المنتج واضغط «تواصل واتساب» — نرجعلك بالسعر حسب الكمية. <span id="updated"></span></p></div>
+    <div class="sh"><small><b class="num">03</b>كتالوج التوريد</small><h2 id="cat-h">منتجات جاهزة تبيعها</h2><p>اختار المنتج واضغط «تواصل واتساب» — نرجعلك بالسعر حسب الكمية. <span id="updated"></span></p></div>
     <div class="bar">
       <div class="search"><input id="q" type="search" placeholder="دوّر على منتج أو كود…" aria-label="بحث في المنتجات"></div>
       <div class="cats" id="cats" role="toolbar" aria-label="الأقسام"></div>
@@ -277,7 +287,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-t
 
 <section id="partners" class="partners-sec" aria-labelledby="p-h">
   <div class="wrap">
-    <div class="sh"><small>اشتغل من غير مخزون</small><h2 id="p-h">منتجات تجار Fulfill Pro</h2><p>منتجات موجودة فعلًا في مخزننا وبتاعة تجار شغالين معانا. ده مش نظام أفلييت: إنت بتشتغل معانا كتاجر، بس من غير ما تشتري بضاعة ولا تشيل مخزون.</p></div>
+    <div class="sh"><small><b class="num">04</b>اشتغل من غير مخزون</small><h2 id="p-h">منتجات تجار Fulfill Pro</h2><p>منتجات موجودة فعلًا في مخزننا وبتاعة تجار شغالين معانا. ده مش نظام أفلييت: إنت بتشتغل معانا كتاجر، بس من غير ما تشتري بضاعة ولا تشيل مخزون.</p></div>
     <div class="p-hero"><figure><img src="https://lh3.googleusercontent.com/d/19DtsXZfsKZgT6mqubyi85xxANcAGoJw_=w1000" alt="صورة توضيحية لمسوّقة بتصوّر منتج" loading="lazy" referrerpolicy="no-referrer"><figcaption class="aicap">صورة توضيحية مولّدة بالذكاء الاصطناعي</figcaption></figure><div class="perks">
       <div class="perk"><b>1</b><h3>مش هتدفع تمن بضاعة</h3><p>البضاعة موجودة في مخزننا، ومش محتاج تشتري أو تخزّن حاجة.</p></div>
       <div class="perk"><b>2</b><h3>ولا هتشيل مرتجعات</h3><p>المرتجع بيرجع مخزننا، فمش هيتبقى عندك بضاعة تلبس فيها.</p></div>
@@ -293,7 +303,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:28px;padding-t
 
 <section id="channels" aria-labelledby="ch-h" style="padding-top:0">
   <div class="wrap">
-    <div class="sh"><small>طرق التواصل</small><h2 id="ch-h">كلّمنا من أي مكان يريّحك</h2><p>فريقنا موجود من السبت للخميس، من 12 الضهر لـ 9 بالليل.</p></div>
+    <div class="sh"><small><b class="num">05</b>طرق التواصل</small><h2 id="ch-h">كلّمنا من أي مكان يريّحك</h2><p>فريقنا موجود من السبت للخميس، من 12 الضهر لـ 9 بالليل.</p></div>
     <div class="chs"><a class="ch" href="https://wa.me/201288512297?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20Fulfill%20Pro" target="_blank" rel="noopener" style="--c:#1fa855"><span class="ic"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm5.8 15.7c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg></span><span><b>واتساب</b><small><span class="ltr">01288512297</span></small></span></a><a class="ch" href="tel:+201288512297" target="_blank" rel="noopener" style="--c:#168BFF"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span><b>اتصل بينا</b><small><span class="ltr">01288512297</span></small></span></a><a class="ch" href="mailto:fullfilpro403@gmail.com" target="_blank" rel="noopener" style="--c:#FF8A24"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg></span><span><b>إيميل</b><small><span class="ltr">fullfilpro403@gmail.com</span></small></span></a><a class="ch" href="https://www.facebook.com/FulfillProEgypt" target="_blank" rel="noopener" style="--c:#1877F2"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4a22 22 0 0 0-2.5-.1c-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8z"/></svg></span><span><b>فيسبوك</b><small>Fulfill Pro</small></span></a><a class="ch" href="https://www.instagram.com/fullfilpro.eg" target="_blank" rel="noopener" style="--c:#d62976"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><span><b>إنستجرام</b><small><span class="ltr">@fullfilpro.eg</span></small></span></a><a class="ch" href="https://www.tiktok.com/@fulfillpro.eg" target="_blank" rel="noopener" style="--c:#111"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1a7 7 0 0 1-3.9-1.2v6.4a6 6 0 1 1-6-6h.6v3.2a2.9 2.9 0 1 0 2.2 2.8V3z"/></svg></span><span><b>تيك توك</b><small><span class="ltr">@fulfillpro.eg</span></small></span></a></div>
     <p class="addr"><span class="ic2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span> حلمية الزيتون، القاهرة — بنشحن لكل محافظات مصر</p>
   </div>
@@ -362,5 +372,5 @@ setup({sheet:"catalog",grid:"grid",q:"q",cats:"cats",count:"count",empty:"empty"
 setup({sheet:"partners",grid:"grid2",q:"q2",cats:"cats2",count:"count2",empty:"empty2",soon:"soon2",badge:"من غير مخزون",alt:true,btn:"اشتغل على المنتج ده",msg:p=>`السلام عليكم، عايز أشتغل على المنتج ده من منتجات تجار Fulfill Pro:\n${p.name}\nكود: ${p.code}`});
 }
 </script>
-</body>
+<script>(function(){if(!('IntersectionObserver' in window))return;var els=document.querySelectorAll('.sh,.s,.step,.ch,.p-hero,.why');var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(el){el.classList.add('rv');io.observe(el)});})();</script></body>
 </html>
