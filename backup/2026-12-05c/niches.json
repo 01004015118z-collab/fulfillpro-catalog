@@ -1,0 +1,172 @@
+[
+ {
+  "name": "كوزمتكس ومستحضرات تجميل",
+  "who": "لو عايز تبدأ في الميك أب والعناية بالبشرة والشعر والبرفانات، وعميلتك ست بتدوّر على براندات معروفة.",
+  "samples": [
+   {
+    "img": "p/BT033.webp",
+    "label": "روج لب جلوس"
+   },
+   {
+    "img": "p/BT004.webp",
+    "label": "ماسكرا ووتر بروف"
+   },
+   {
+    "img": "p/BT006.webp",
+    "label": "فاونديشن برايمر"
+   },
+   {
+    "img": "p/BT028.webp",
+    "label": "بلاشر"
+   },
+   {
+    "img": "p/BT048.webp",
+    "label": "باليت ظلال عيون"
+   },
+   {
+    "img": "p/BT479.webp",
+    "label": "سيرام بشرة"
+   },
+   {
+    "img": "p/BT514.webp",
+    "label": "سيرام شعر"
+   },
+   {
+    "img": "p/BT491.webp",
+    "label": "بودي سبلاش"
+   }
+  ]
+ },
+ {
+  "name": "أدوات منزلية ومطبخ",
+  "who": "لو بتبيع لست البيت: أدوات تقديم، زمزميات وترامس، شموع وزينة المواسم.",
+  "samples": [
+   {
+    "img": "assets/FP-H02-2Lxf7AjQ.jpg",
+    "label": "طقم معالق توزيع"
+   },
+   {
+    "img": "assets/FP-H03-B4dS70ND.jpg",
+    "label": "زمزمية ستانلس"
+   },
+   {
+    "img": "assets/FP-H08-DB7x8imU.jpg",
+    "label": "ترمس بأكواب"
+   },
+   {
+    "img": "assets/FP-H10-BMVtzxRn.jpg",
+    "label": "مج حراري بشفاطة"
+   },
+   {
+    "img": "assets/FP-H07-DL7zhuwT.jpg",
+    "label": "زمزمية أطفال"
+   },
+   {
+    "img": "assets/FP-H06-B8l0akv9.jpg",
+    "label": "علبة شموع ملونة"
+   },
+   {
+    "img": "assets/FP-S01-yQyCQ7sr.jpg",
+    "label": "ستارة إضاءة رمضان"
+   }
+  ]
+ },
+ {
+  "name": "إكسسوارات موبايل",
+  "who": "لو عايز منتجات سريعة الحركة وسعرها في متناول الكل: كابلات وشواحن وسماعات.",
+  "samples": [
+   {
+    "img": "assets/FP-M02-R07C8Ysz.jpg",
+    "label": "كابل تايب سي"
+   },
+   {
+    "img": "assets/FP-M03-BkbSrZZL.jpg",
+    "label": "كابل آيفون"
+   },
+   {
+    "img": "assets/FP-M05-rSOPI2tk.jpg",
+    "label": "شاحن ساعة ذكية"
+   },
+   {
+    "img": "assets/FP-M06-DXgbQ3fJ.jpg",
+    "label": "سماعة سلكية"
+   },
+   {
+    "img": "assets/FP-M07-UbLhi23H.jpg",
+    "label": "إيربودز لاسلكية"
+   },
+   {
+    "img": "assets/FP-M08-BlswEOBG.jpg",
+    "label": "إيربود بعزل ضوضاء"
+   },
+   {
+    "img": "assets/FP-M09-CwZ4pwRX.jpg",
+    "label": "سماعة رقبة"
+   }
+  ]
+ },
+ {
+  "name": "شنط ومحافظ",
+  "who": "لو جمهورك بيحب الموضة والإكسسوارات: شنط كتف وكروس وهاند ومحافظ.",
+  "samples": [
+   {
+    "img": "assets/FP-B01-CuzBYjw4.jpg",
+    "label": "شنطة كتف وكروس"
+   },
+   {
+    "img": "assets/FP-B02-fnf6Btap.jpg",
+    "label": "شنطة جامعة"
+   },
+   {
+    "img": "assets/FP-B03-CSaNKCs6.jpg",
+    "label": "شنطة ميني هاند"
+   },
+   {
+    "img": "assets/FP-B05-61v5cFSV.jpg",
+    "label": "شنطة رجالي بجيوب"
+   },
+   {
+    "img": "assets/FP-B07-FPU9wohg.jpg",
+    "label": "محفظة حريمي"
+   }
+  ]
+ },
+ {
+  "name": "ملابس حريمي وأطفال",
+  "who": "لو عايز تشتغل في الملابس: بيجامات وعبايات ولانجيري وكولونات بمقاسات كبيرة، وملابس بناتي.",
+  "samples": [
+   {
+    "img": "assets/FP-C05-BcygNhBs.jpg",
+    "label": "بيجامة شتوي مقاسات كبيرة"
+   },
+   {
+    "img": "assets/FP-C03-Cvd8xqXu.jpg",
+    "label": "عباية قطيفة"
+   },
+   {
+    "img": "assets/FP-C14-BMVkHy_N.jpg",
+    "label": "لانجيري"
+   },
+   {
+    "img": "assets/FP-C18-ClihXEsm.jpg",
+    "label": "طقم في علبة هدية"
+   },
+   {
+    "img": "assets/FP-C09-CIz7g8jG.jpg",
+    "label": "كولون شتوي مبطن"
+   },
+   {
+    "img": "assets/FP-C08-DrQ38T_y.jpg",
+    "label": "بنطلون مشجر"
+   },
+   {
+    "img": "assets/FP-C01-BkMYcIm2.jpg",
+    "label": "طقم بناتي"
+   },
+   {
+    "img": "assets/FP-C21-CYj90Bu-.jpg",
+    "label": "كولون بناتي"
+   }
+  ]
+ }
+]
